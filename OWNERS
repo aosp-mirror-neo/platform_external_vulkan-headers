@@ -6,7 +6,6 @@ chrisforbes@google.com
 cnorthrop@google.com
 geofflang@google.com
 ianelliott@google.com
-jessehall@google.com
 natsu@google.com
 yuxinhu@google.com
 include platform/system/core:main:/janitors/OWNERS #{LAST_RESORT_SUGGESTION}
